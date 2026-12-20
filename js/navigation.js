@@ -13,12 +13,14 @@
         navLinks.classList.add("open");
         menuToggle.setAttribute("aria-expanded", "true");
         menuToggle.setAttribute("aria-label", "Close menu");
+        menuToggle.textContent = "✕";
     }
 
     function closeMenu() {
         navLinks.classList.remove("open");
         menuToggle.setAttribute("aria-expanded", "false");
         menuToggle.setAttribute("aria-label", "Open menu");
+        menuToggle.textContent = "☰";
     }
 
     menuToggle.addEventListener("click", () => {
@@ -33,7 +35,12 @@
 
     // Close after clicking a navigation link
     navLinks.querySelectorAll('a[href^="#"]').forEach(link => {
-        link.addEventListener("click", closeMenu);
+        link.addEventListener("click", () => {
+            navLinks.querySelectorAll("a").forEach(a =>
+                a.classList.remove("active"));
+            link.classList.add("active");
+            closeMenu();
+        });
     });
 
     // Close on outside click
@@ -55,7 +62,7 @@
 
     // Close when switching to desktop
     window.addEventListener("resize", () => {
-        if (window.innerWidth > 760) {
+        if (window.innerWidth > 768) {
             closeMenu();
         }
     });

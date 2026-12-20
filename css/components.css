@@ -1500,8 +1500,8 @@
         align-items: stretch;
         gap: 0;
         padding: 12px 22px 20px;
-        border-bottom: 1px solid var(--border-color);
-        background: var(--header-bg);
+        border-bottom: 1px solid var(--border);
+        background: var(--surface);
         backdrop-filter: blur(18px);
         -webkit-backdrop-filter: blur(18px);
         opacity: 0;
@@ -1510,7 +1510,7 @@
         transition: all 0.3s ease;
     }
 
-    .nav-links.active {
+    .nav-links.open {
         opacity: 1;
         visibility: visible;
         transform: translateY(0);
