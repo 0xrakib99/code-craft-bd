@@ -1,0 +1,640 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Code Craft BD | Digital Development Studio</title>
+
+    <meta name="description"
+          content="Code Craft BD - Professional Flutter App Development, Web Development and UI/UX Design Studio.">
+
+    <meta name="author" content="Code Craft BD">
+    <meta name="theme-color" content="#0b0b0d">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/components.css">
+    <link rel="stylesheet" href="./css/animations.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+
+    <!-- Cursor CSS fallback -->
+    <style>
+        @media (pointer: fine) {
+            html,
+            body,
+            body * {
+                cursor: none !important;
+            }
+
+            #golden-smoke-cursor {
+                position: fixed;
+                inset: 0;
+                width: 100%;
+                height: 100%;
+                pointer-events: none;
+                z-index: 2147483647;
+            }
+        }
+
+        @media (pointer: coarse) {
+            html,
+            body,
+            body * {
+                cursor: auto !important;
+            }
+        }
+    </style>
+</head>
+
+<body id="top">
+
+<!-- ==================================
+     HEADER
+=================================== -->
+
+<header class="header">
+    <div class="container navbar">
+
+        <a href="#home" class="brand">
+
+            <img
+                    src="image/logo/logo.jpg"
+                    alt="Code Craft BD Logo"
+                    class="brand-logo"
+            >
+
+            <span class="brand-text">
+    <strong>CODE CRAFT <span class="brand-bd">BD</span></strong>
+    <span>DIGITAL DEVELOPMENT</span>
+</span>
+
+        </a>
+
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#work">Projects</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-actions">
+
+            <button class="theme-toggle" id="themeToggle"
+                    aria-label="Toggle theme">
+                ◐
+            </button>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle menu">
+                ☰
+            </button>
+
+        </div>
+
+    </div>
+</header>
+
+
+<!-- ==================================
+     HERO
+=================================== -->
+
+<main>
+
+
+    <!-- ==================================
+     HOME SECTION
+================================== -->
+
+    <section class="home-section" id="home">
+
+        <!-- Background Glow -->
+        <div class="home-glow glow-one"></div>
+        <div class="home-glow glow-two"></div>
+
+        <div class="home-container">
+
+            <!-- LEFT CONTENT -->
+            <div class="home-content">
+
+            <span class="home-badge">
+                <span class="status-dot"></span>
+                WELCOME TO CODE CRAFT BD
+            </span>
+
+                <h1>
+                    We Build Digital
+                    <span>Experiences</span>
+                    That Matter.
+                </h1>
+
+                <p>
+                    Transforming creative ideas into powerful digital
+                    solutions with Flutter App Development, Web
+                    Development and Modern UI/UX Design.
+                </p>
+
+                <!-- Buttons -->
+                <div class="home-buttons">
+
+                    <a href="#work" class="home-btn primary-btn">
+                        Explore Projects →
+                    </a>
+
+                    <a href="#contact" class="home-btn secondary-btn">
+                        Contact Us
+                    </a>
+
+                </div>
+
+                <!-- Stats -->
+                <div class="home-stats">
+
+                    <div>
+                        <h3>Apps</h3>
+                        <span>Development</span>
+                    </div>
+
+                    <div>
+                        <h3>Web</h3>
+                        <span>Solutions</span>
+                    </div>
+
+                    <div>
+                        <h3>UI/UX</h3>
+                        <span>Creative Design</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT VISUAL -->
+            <div class="home-visual">
+
+                <!-- Orbit Animation -->
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <!-- Logo Image -->
+                <div class="home-logo-card">
+
+                    <img
+                            src="image/logo/craft.png"
+                            alt="CODE CRAFT BD - Digital Development"
+                            class="home-logo-image"
+                    >
+
+                </div>
+
+                <!-- Floating Service Cards -->
+                <div class="service-tag tag-1">💻 Web Development</div>
+                <div class="service-tag tag-2">📱 Flutter Apps</div>
+                <div class="service-tag tag-3">🎨 UI/UX Design</div>
+                <div class="service-tag tag-4">⚙️ Software</div>
+                <div class="service-tag tag-5">🛒 E-commerce</div>
+                <div class="service-tag tag-6">🌐 Web Apps</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==================================
+         ABOUT
+    =================================== -->
+
+
+    <section class="about-section" id="about">
+        <div class="about-container">
+
+            <!-- Left Content -->
+            <div class="about-content">
+                <span class="section-label">OUR APPROACH</span>
+
+                <h2>
+                    Technology With<br>
+                    Purpose. Ideas With<br>
+                    <span>Possibility.</span>
+                </h2>
+
+                <div class="title-line"></div>
+
+                <p>
+                    At Code Craft BD, we believe technology is more
+                    than just code — it's a bridge between your ideas
+                    and real-world impact. We turn challenges into
+                    opportunities with clean, scalable and
+                    future-ready digital solutions.
+                </p>
+            </div>
+
+            <!-- Right Visual -->
+            <div class="about-visual">
+
+                <div class="service-tag tag-1">💻 Web Development</div>
+                <div class="service-tag tag-2">📱 Flutter Apps</div>
+                <div class="service-tag tag-3">🎨 UI/UX Design</div>
+                <div class="service-tag tag-4">⚙️ Software</div>
+                <div class="service-tag tag-5">🛒 E-commerce</div>
+                <div class="service-tag tag-6">🌐 Web Apps</div>
+
+                <div class="logo-card">
+                    <div class="logo-symbol">C</div>
+                    <h3>CODE CRAFT <span>BD</span></h3>
+                    <small>DIGITAL DEVELOPMENT</small>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================================
+         SERVICES
+    =================================== -->
+
+    <section class="section" id="services">
+        <div class="container">
+
+            <span class="section-kicker">WHAT WE DO</span>
+            <h2>Our Services</h2>
+
+            <div class="service-grid">
+
+                <article class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3>Flutter App Development</h3>
+                    <p>
+                        Modern cross-platform mobile applications
+                        with beautiful UI and powerful functionality.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">🌐</div>
+                    <h3>Web Development</h3>
+                    <p>
+                        Responsive, modern and professional websites
+                        for businesses and startups.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>UI/UX Design</h3>
+                    <p>
+                        Clean, user-friendly and attractive interfaces
+                        for digital products.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================================
+         PROJECTS
+    =================================== -->
+
+    <section class="section" id="work">
+        <div class="container">
+
+            <span class="section-kicker">OUR WORK</span>
+            <h2>Featured Projects</h2>
+
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="image/logo/FarmCare.png"
+                             alt="FarmCare app">
+                    </div>
+
+                    <div class="project-content">
+                        <h3>FarmCare</h3>
+                        <p>
+                            Smart cattle and goat farm management
+                            application.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>GetX</span>
+                            <span>Firebase</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="image/logo/shop.png"
+                             alt="Dukaner Hisab app">
+                    </div>
+
+                    <div class="project-content">
+                        <h3>Dukaner Hisab</h3>
+                        <p>
+                            Simple business management and product
+                            tracking application.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>Firebase</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="image/logo/EduNest.png"
+                             alt="EduNest app">
+                    </div>
+
+                    <div class="project-content">
+                        <h3>EduNest</h3>
+                        <p>
+                            A smart learning platform for students.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>GetX</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="image/logo/alarm.png"
+                             alt="EduNest app">
+                    </div>
+
+                    <div class="project-content">
+                        <h3>Smart Alarm</h3>
+                        <p>
+                            A Powerful Smart Alarm Solution for a Smarter, More Productive Lifestyle.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>GetX</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="image/logo/FlashCard.png"
+                             alt="EduNest app">
+                    </div>
+
+                    <div class="project-content">
+                        <h3>FlashCard Learn App</h3>
+                        <p>
+                            A smart learning platform for students.
+                            Learn Smarter, Remember Longer!
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>GetX</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="image/logo/Birthday.png"
+                             alt="EduNest app">
+                    </div>
+
+                    <div class="project-content">
+                        <h3>Birthday App</h3>
+                        <p>
+                            Never Miss a Birthday. Make Every Moment Special!
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>GetX</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+
+        </div>
+    </section>
+
+
+    <!-- ==================================
+         TECHNOLOGY
+    =================================== -->
+
+    <section class="section" id="technology">
+        <div class="container">
+
+            <span class="section-kicker">OUR STACK</span>
+            <h2>Technologies We Use</h2>
+
+            <div class="tech-grid">
+                <span class="tech-item">Flutter</span>
+                <span class="tech-item">Dart</span>
+                <span class="tech-item">Firebase</span>
+                <span class="tech-item">Supabase</span>
+                <span class="tech-item">HTML5</span>
+                <span class="tech-item">CSS3</span>
+                <span class="tech-item">JavaScript</span>
+                <span class="tech-item">GitHub</span>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ==================================
+         PROCESS
+    =================================== -->
+
+    <section class="section" id="process">
+        <div class="container">
+
+            <span class="section-kicker">HOW WE WORK</span>
+            <h2>Our Development Process</h2>
+
+            <div class="process-grid">
+
+                <article class="process-card">
+                    <span class="process-number">01</span>
+                    <h3>Planning</h3>
+                    <p>Understanding your idea and requirements.</p>
+                </article>
+
+                <article class="process-card">
+                    <span class="process-number">02</span>
+                    <h3>Design</h3>
+                    <p>Creating clean and modern UI/UX designs.</p>
+                </article>
+
+                <article class="process-card">
+                    <span class="process-number">03</span>
+                    <h3>Development</h3>
+                    <p>Building your digital product.</p>
+                </article>
+
+                <article class="process-card">
+                    <span class="process-number">04</span>
+                    <h3>Delivery</h3>
+                    <p>Testing, optimization and final delivery.</p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================================
+         CONTACT
+    =================================== -->
+
+    <section class="section" id="contact">
+        <div class="container">
+
+            <span class="section-kicker">GET IN TOUCH</span>
+            <h2>Let's Build Something Great</h2>
+
+            <div class="contact-grid">
+
+                <div class="contact-details">
+
+                    <div class="contact-item">
+                        <div class="contact-icon">✉</div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:hello@codecraftbd@gmail.com">
+                               codecraftbd07@gmail.com
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💻</div>
+                        <div>
+                            <h4>GitHub</h4>
+                            <a href="https://github.com/0xrakib99"
+                               target="_blank" rel="noopener noreferrer">
+                                github.com/0xrakib99
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <form class="contact-form" id="contactForm">
+
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name"
+                               placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email"
+                               placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message"
+                                  placeholder="Tell us about your project"
+                                  required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Send Message →
+                    </button>
+
+                    <p class="form-note" id="formNote"></p>
+
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+
+<!-- ==================================
+     FOOTER
+=================================== -->
+
+<footer class="footer">
+    <div class="container footer-content">
+
+        <p>
+            © <span id="year"></span> Code Craft BD.
+            All rights reserved.
+        </p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#work">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </div>
+</footer>
+
+
+<!-- BACK TO TOP -->
+
+<a href="#top" class="back-to-top" id="backToTop"
+   aria-label="Back to top">
+    ↑
+</a>
+
+
+<!-- ==================================
+     JAVASCRIPT
+=================================== -->
+
+<script src="./js/theme.js"></script>
+<script src="./js/navigation.js"></script>
+<script src="./js/animations.js"></script>
+<script src="./js/projects.js"></script>
+<script src="./js/contact.js"></script>
+<script src="./js/main.js"></script>
+
+<!-- GOLDEN SMOKE CURSOR - LOAD ONCE -->
+<script src="./js/cursor.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
