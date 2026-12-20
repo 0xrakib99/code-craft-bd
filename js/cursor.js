@@ -6,8 +6,11 @@
 ========================================== */
 
 (() => {
-    // Desktop mouse only
-    if (!window.matchMedia("(pointer: fine)").matches) return;
+    // Respect reduced-motion preference
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    // Desktop: mouse trail. Mobile/touch: finger trail + tap burst
+    // (touch has no hover cursor, so the effect follows the finger).
 
     // Prevent duplicate cursor
     if (document.getElementById("golden-smoke-cursor")) return;
@@ -156,10 +159,65 @@
             }
         }
 
+        lastMouse.x = mouse.x;
+        lastMouse.y = mouse.y;
+
+    });
+
+    // Touch: golden smoke follows the finger, burst on tap.
+    // Passive listeners + pointer-events:none canvas: scrolling/taps unaffected.
+    function touchTrail(touch) {
+        mouse.x = touch.clientX;
+        mouse.y = touch.clientY;
+
+        const dx = mouse.x - lastMouse.x;
+        const dy = mouse.y - lastMouse.y;
+        const distance = Math.sqrt(dx * dx + dy * dy);
+
+        if (distance > 1 && lastMouse.x >= 0) {
+            const steps = Math.min(Math.ceil(distance / 3), 18);
+            for (let i = 0; i < steps; i++) {
+                const progress = i / steps;
+                createParticle(
+                    lastMouse.x + dx * progress,
+                    lastMouse.y + dy * progress,
+                    dx / distance,
+                    dy / distance
+                );
+            }
+        }
+
         lastMouse.x = mouse.x;
         lastMouse.y = mouse.y;
+    }
 
-    });
+    window.addEventListener("touchstart", (e) => {
+        const touch = e.touches[0];
+        if (!touch) return;
+        lastMouse.x = touch.clientX;
+        lastMouse.y = touch.clientY;
+        touchTrail(touch);
+        // Tap burst of golden sparks
+        for (let i = 0; i < 16; i++) {
+            createParticle(touch.clientX, touch.clientY, 0, 0);
+        }
+    }, { passive: true });
+
+    window.addEventListener("touchmove", (e) => {
+        if (e.touches[0]) touchTrail(e.touches[0]);
+    }, { passive: true });
+
+    const endTouch = () => {
+        // Hide golden head; existing smoke fades out on its own
+        mouse.x = -100;
+        mouse.y = -100;
+        lastMouse.x = -100;
+        lastMouse.y = -100;
+    };
+
+    window.addEventListener("touchend", endTouch, { passive: true });
+    window.addEventListener("touchcancel", endTouch, { passive: true });
+
 
     // Draw Golden Orange Smoke
     function drawParticle(p) {
