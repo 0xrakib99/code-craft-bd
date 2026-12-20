@@ -4,7 +4,7 @@
 ========================================= */
 
 (() => {
-    const projects = document.querySelectorAll(".project");
+    const projects = document.querySelectorAll(".project-card");
 
     projects.forEach(project => {
         project.addEventListener("pointermove", event => {
