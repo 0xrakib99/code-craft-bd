@@ -1042,6 +1042,62 @@
     border-color: rgba(var(--accent-rgb), 0.45);
 }
 
+.project-footer {
+    margin-top: 18px;
+}
+
+.project-repo-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 10px 14px;
+    border: 1px solid rgba(var(--accent-rgb), 0.35);
+    border-radius: 12px;
+    color: var(--text);
+    background: rgba(var(--accent-rgb), 0.07);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.project-repo-icon {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    color: var(--accent);
+}
+
+.project-repo-arrow {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    margin-left: auto;
+    color: var(--muted);
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.project-repo-link:hover {
+    border-color: rgba(var(--accent-rgb), 0.65);
+    background: rgba(var(--accent-rgb), 0.16);
+    transform: translateY(-2px);
+}
+
+.project-repo-link:hover .project-repo-arrow {
+    color: var(--accent);
+    transform: translate(2px, -2px);
+}
+
+.project-repo-link:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
 /* ==========================================
    10. TECHNOLOGY CLOUD
 ========================================== */
@@ -1384,6 +1440,8 @@
     .service-card,
     .project-card,
     .project-icon,
+    .project-repo-link,
+    .project-repo-arrow,
     .tech-item,
     .process-card,
     .back-to-top,
