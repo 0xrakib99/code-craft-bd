@@ -877,6 +877,21 @@
     gap: 24px;
 }
 
+/* 8 cards on desktop: 3 + 3 + 2, last row centered */
+@media (min-width: 1025px) {
+    .project-grid {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .project-grid .project-card {
+        grid-column: span 2;
+    }
+
+    .project-grid .project-card:nth-child(7) {
+        grid-column: 2 / span 2;
+    }
+}
+
 .project-card {
     --accent: #ff9800;
     --accent-rgb: 255, 152, 0;
